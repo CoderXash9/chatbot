@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Nova, a friendly browser-based chatbot." />
+    <title>Nova Chatbot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">N</div>
+          <div><strong>Nova</strong><span>Personal assistant</span></div>
+        </div>
+        <button class="new-chat" id="newChatButton" type="button"><span>+</span> New conversation</button>
+        <div class="sidebar-copy">
+          <span class="eyebrow">Built for small moments</span>
+          <h1>A little clarity, right when you need it.</h1>
+          <p>Ask a question, untangle an idea, or simply say hello.</p>
+        </div>
+        <div class="status-card"><span class="status-dot"></span><div><strong>Nova is online</strong><span>Runs privately in your browser</span></div></div>
+      </aside>
+
+      <section class="chat-panel" aria-label="Chat with Nova">
+        <header class="chat-header">
+          <div><span class="eyebrow">Current conversation</span><h2>Good to see you.</h2></div>
+          <button class="icon-button" id="clearButton" type="button" aria-label="Clear conversation" title="Clear conversation">↻</button>
+        </header>
+
+        <div class="messages" id="messages" role="log" aria-live="polite" aria-label="Conversation messages"></div>
+
+        <div class="suggestions" id="suggestions" aria-label="Suggested prompts">
+          <button type="button" data-prompt="Give me a quick productivity tip">Productivity tip <span>↗</span></button>
+          <button type="button" data-prompt="Help me brainstorm a project idea">Brainstorm with me <span>↗</span></button>
+          <button type="button" data-prompt="Tell me something interesting">Surprise me <span>↗</span></button>
+        </div>
+
+        <form class="composer" id="chatForm">
+          <label class="sr-only" for="messageInput">Message Nova</label>
+          <textarea id="messageInput" rows="1" maxlength="500" placeholder="Write a message..." required></textarea>
+          <button class="send-button" id="sendButton" type="submit" aria-label="Send message">↑</button>
+        </form>
+        <p class="footer-note">Nova can make mistakes. Keep the important decisions yours.</p>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
